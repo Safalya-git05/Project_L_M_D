@@ -1,0 +1,402 @@
+{
+  "users": [
+    {
+      "id": "usr_admin_1",
+      "name": "Asha Admin",
+      "email": "admin@lmd.test",
+      "phone": "+91 90000 10001",
+      "role": "admin",
+      "passwordHash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+      "address": "Operations HQ, Connaught Place"
+    },
+    {
+      "id": "usr_customer_1",
+      "name": "Priya Sharma",
+      "email": "customer@lmd.test",
+      "phone": "+91 90000 20001",
+      "role": "customer",
+      "passwordHash": "b041c0aeb35bb0fa4aa668ca5a920b590196fdaf9a00eb852c9b7f4d123cc6d6",
+      "address": "21 Janpath Road, Connaught Place"
+    },
+    {
+      "id": "usr_customer_2",
+      "name": "Karan Mehta",
+      "email": "karan@lmd.test",
+      "phone": "+91 90000 20002",
+      "role": "customer",
+      "passwordHash": "b041c0aeb35bb0fa4aa668ca5a920b590196fdaf9a00eb852c9b7f4d123cc6d6",
+      "address": "47 Ring Road, Lajpat Nagar"
+    },
+    {
+      "id": "usr_agent_north",
+      "name": "Amit Verma",
+      "email": "agent.north@lmd.test",
+      "phone": "+91 90000 30001",
+      "role": "agent",
+      "passwordHash": "f44d1ac9bf0c69b083380b86dbdf3b73797150e3cca4820ac399f7917e607647",
+      "address": "Civil Lines dispatch point"
+    },
+    {
+      "id": "usr_agent_central",
+      "name": "Neha Rao",
+      "email": "agent.central@lmd.test",
+      "phone": "+91 90000 30002",
+      "role": "agent",
+      "passwordHash": "f44d1ac9bf0c69b083380b86dbdf3b73797150e3cca4820ac399f7917e607647",
+      "address": "Nehru Place dispatch point"
+    },
+    {
+      "id": "usr_agent_south",
+      "name": "Rohan Singh",
+      "email": "agent.south@lmd.test",
+      "phone": "+91 90000 30003",
+      "role": "agent",
+      "passwordHash": "f44d1ac9bf0c69b083380b86dbdf3b73797150e3cca4820ac399f7917e607647",
+      "address": "Saket dispatch point"
+    }
+  ],
+  "zones": [
+    {
+      "id": "zone_north",
+      "name": "North Zone",
+      "areas": [
+        "Connaught Place",
+        "Karol Bagh",
+        "Civil Lines"
+      ],
+      "pincodes": [
+        "110001",
+        "110005",
+        "110007"
+      ],
+      "centroid": {
+        "lat": 28.6507,
+        "lng": 77.2334
+      }
+    },
+    {
+      "id": "zone_central",
+      "name": "Central Zone",
+      "areas": [
+        "Lajpat Nagar",
+        "Nehru Place",
+        "Okhla"
+      ],
+      "pincodes": [
+        "110020",
+        "110024",
+        "110065"
+      ],
+      "centroid": {
+        "lat": 28.5485,
+        "lng": 77.2588
+      }
+    },
+    {
+      "id": "zone_south",
+      "name": "South Zone",
+      "areas": [
+        "Saket",
+        "Vasant Kunj",
+        "Chhatarpur"
+      ],
+      "pincodes": [
+        "110030",
+        "110044",
+        "110074"
+      ],
+      "centroid": {
+        "lat": 28.5245,
+        "lng": 77.1855
+      }
+    }
+  ],
+  "rateCards": [
+    {
+      "id": "rate_b2c_north_north",
+      "orderType": "B2C",
+      "fromZoneId": "zone_north",
+      "toZoneId": "zone_north",
+      "baseKg": 1,
+      "baseCharge": 65,
+      "additionalKgCharge": 18
+    },
+    {
+      "id": "rate_b2c_north_central",
+      "orderType": "B2C",
+      "fromZoneId": "zone_north",
+      "toZoneId": "zone_central",
+      "baseKg": 1,
+      "baseCharge": 90,
+      "additionalKgCharge": 24
+    },
+    {
+      "id": "rate_b2c_north_south",
+      "orderType": "B2C",
+      "fromZoneId": "zone_north",
+      "toZoneId": "zone_south",
+      "baseKg": 1,
+      "baseCharge": 115,
+      "additionalKgCharge": 30
+    },
+    {
+      "id": "rate_b2c_central_north",
+      "orderType": "B2C",
+      "fromZoneId": "zone_central",
+      "toZoneId": "zone_north",
+      "baseKg": 1,
+      "baseCharge": 90,
+      "additionalKgCharge": 24
+    },
+    {
+      "id": "rate_b2c_central_central",
+      "orderType": "B2C",
+      "fromZoneId": "zone_central",
+      "toZoneId": "zone_central",
+      "baseKg": 1,
+      "baseCharge": 60,
+      "additionalKgCharge": 16
+    },
+    {
+      "id": "rate_b2c_central_south",
+      "orderType": "B2C",
+      "fromZoneId": "zone_central",
+      "toZoneId": "zone_south",
+      "baseKg": 1,
+      "baseCharge": 80,
+      "additionalKgCharge": 22
+    },
+    {
+      "id": "rate_b2c_south_north",
+      "orderType": "B2C",
+      "fromZoneId": "zone_south",
+      "toZoneId": "zone_north",
+      "baseKg": 1,
+      "baseCharge": 115,
+      "additionalKgCharge": 30
+    },
+    {
+      "id": "rate_b2c_south_central",
+      "orderType": "B2C",
+      "fromZoneId": "zone_south",
+      "toZoneId": "zone_central",
+      "baseKg": 1,
+      "baseCharge": 80,
+      "additionalKgCharge": 22
+    },
+    {
+      "id": "rate_b2c_south_south",
+      "orderType": "B2C",
+      "fromZoneId": "zone_south",
+      "toZoneId": "zone_south",
+      "baseKg": 1,
+      "baseCharge": 62,
+      "additionalKgCharge": 17
+    },
+    {
+      "id": "rate_b2b_north_north",
+      "orderType": "B2B",
+      "fromZoneId": "zone_north",
+      "toZoneId": "zone_north",
+      "baseKg": 1,
+      "baseCharge": 110,
+      "additionalKgCharge": 35
+    },
+    {
+      "id": "rate_b2b_north_central",
+      "orderType": "B2B",
+      "fromZoneId": "zone_north",
+      "toZoneId": "zone_central",
+      "baseKg": 1,
+      "baseCharge": 140,
+      "additionalKgCharge": 45
+    },
+    {
+      "id": "rate_b2b_north_south",
+      "orderType": "B2B",
+      "fromZoneId": "zone_north",
+      "toZoneId": "zone_south",
+      "baseKg": 1,
+      "baseCharge": 175,
+      "additionalKgCharge": 55
+    },
+    {
+      "id": "rate_b2b_central_north",
+      "orderType": "B2B",
+      "fromZoneId": "zone_central",
+      "toZoneId": "zone_north",
+      "baseKg": 1,
+      "baseCharge": 140,
+      "additionalKgCharge": 45
+    },
+    {
+      "id": "rate_b2b_central_central",
+      "orderType": "B2B",
+      "fromZoneId": "zone_central",
+      "toZoneId": "zone_central",
+      "baseKg": 1,
+      "baseCharge": 100,
+      "additionalKgCharge": 32
+    },
+    {
+      "id": "rate_b2b_central_south",
+      "orderType": "B2B",
+      "fromZoneId": "zone_central",
+      "toZoneId": "zone_south",
+      "baseKg": 1,
+      "baseCharge": 130,
+      "additionalKgCharge": 42
+    },
+    {
+      "id": "rate_b2b_south_north",
+      "orderType": "B2B",
+      "fromZoneId": "zone_south",
+      "toZoneId": "zone_north",
+      "baseKg": 1,
+      "baseCharge": 175,
+      "additionalKgCharge": 55
+    },
+    {
+      "id": "rate_b2b_south_central",
+      "orderType": "B2B",
+      "fromZoneId": "zone_south",
+      "toZoneId": "zone_central",
+      "baseKg": 1,
+      "baseCharge": 130,
+      "additionalKgCharge": 42
+    },
+    {
+      "id": "rate_b2b_south_south",
+      "orderType": "B2B",
+      "fromZoneId": "zone_south",
+      "toZoneId": "zone_south",
+      "baseKg": 1,
+      "baseCharge": 105,
+      "additionalKgCharge": 34
+    }
+  ],
+  "codSurcharges": {
+    "B2B": 75,
+    "B2C": 45
+  },
+  "agents": [
+    {
+      "id": "agent_north",
+      "userId": "usr_agent_north",
+      "zoneId": "zone_north",
+      "currentLocation": {
+        "lat": 28.658,
+        "lng": 77.223
+      },
+      "available": false,
+      "activeOrderId": "ord_seed_001"
+    },
+    {
+      "id": "agent_central",
+      "userId": "usr_agent_central",
+      "zoneId": "zone_central",
+      "currentLocation": {
+        "lat": 28.55,
+        "lng": 77.25
+      },
+      "available": true,
+      "activeOrderId": null
+    },
+    {
+      "id": "agent_south",
+      "userId": "usr_agent_south",
+      "zoneId": "zone_south",
+      "currentLocation": {
+        "lat": 28.521,
+        "lng": 77.2
+      },
+      "available": true,
+      "activeOrderId": null
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord_seed_001",
+      "customerId": "usr_customer_1",
+      "createdBy": "usr_admin_1",
+      "pickup": {
+        "line1": "21 Janpath Road",
+        "area": "Connaught Place",
+        "pincode": "110001",
+        "lat": 28.627,
+        "lng": 77.219
+      },
+      "drop": {
+        "line1": "47 Ring Road",
+        "area": "Lajpat Nagar",
+        "pincode": "110024",
+        "lat": 28.566,
+        "lng": 77.243
+      },
+      "package": {
+        "lengthCm": 20,
+        "breadthCm": 15,
+        "heightCm": 12,
+        "actualWeightKg": 2.4,
+        "volumetricWeightKg": 0.72,
+        "billableWeightKg": 3
+      },
+      "orderType": "B2C",
+      "paymentType": "COD",
+      "pickupZoneId": "zone_north",
+      "dropZoneId": "zone_central",
+      "chargeBreakdown": {
+        "rateCardId": "rate_b2c_north_central",
+        "baseCharge": 90,
+        "baseKg": 1,
+        "additionalKg": 2,
+        "additionalCharge": 48,
+        "codSurcharge": 45,
+        "total": 183,
+        "currency": "INR"
+      },
+      "status": "Assigned",
+      "agentId": "agent_north",
+      "scheduledDate": "2026-07-15",
+      "rescheduleDate": null,
+      "failedReason": null,
+      "createdAt": "2026-07-14T09:00:00.000Z",
+      "updatedAt": "2026-07-14T09:12:00.000Z",
+      "trackingHistory": [
+        {
+          "id": "trk_seed_001",
+          "status": "Created",
+          "note": "Order created by admin after charge confirmation.",
+          "actorId": "usr_admin_1",
+          "actorRole": "admin",
+          "actorName": "Asha Admin",
+          "createdAt": "2026-07-14T09:00:00.000Z"
+        },
+        {
+          "id": "trk_seed_002",
+          "status": "Assigned",
+          "note": "Assigned to nearest available North Zone agent.",
+          "actorId": "usr_admin_1",
+          "actorRole": "admin",
+          "actorName": "Asha Admin",
+          "createdAt": "2026-07-14T09:12:00.000Z"
+        }
+      ]
+    }
+  ],
+  "notifications": [
+    {
+      "id": "ntf_seed_001",
+      "orderId": "ord_seed_001",
+      "userId": "usr_customer_1",
+      "channels": [
+        "email",
+        "sms"
+      ],
+      "subject": "Order Assigned",
+      "message": "Your order ord_seed_001 has been assigned to Amit Verma.",
+      "status": "queued",
+      "createdAt": "2026-07-14T09:12:00.000Z"
+    }
+  ]
+}
